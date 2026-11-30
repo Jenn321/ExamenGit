@@ -1,1 +1,2 @@
-Archivo utulizado para realizar pruebas con Git
+Archivo utilizando para realizar pruebas con Git
+Segunda modificación del archivo de pruebas
